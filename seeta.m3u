@@ -24,7 +24,7 @@ https://tvsen7.aynaott.com/Sports1/tracks-v1a1/index.m3u8
 #EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/43/3/willow-movie-1988-logo-png_seeklogo-438820.png",group-title="Sports",Willow 2
 https://tvsen7.aynaott.com/rEBp38Ax/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/34/1/la-liga-logo-png_seeklogo-341075.png",group-title="Sports",Laliga
-https://wiselp.wiseplayout.com/9X_Tashan/SD504/SD504.m3u8
+# https://wiselp.wiseplayout.com/9X_Tashan/SD504/SD504.m3u8
 #EXTINF:-1  tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b5/XTRA_2.png",group-title="Sports",BeIN Sports Extra
 https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/DzDHjCJm/20240823_024249.png",group-title="Sports",Star Sports 1

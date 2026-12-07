@@ -128,7 +128,7 @@ https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
 #EXTINF:-1  tvg-logo="https://c7.alamy.com/comp/2RCYNWT/srk-logo-srk-letter-srk-letter-logo-design-initials-srk-logo-linked-with-circle-and-uppercase-monogram-logo-srk-typography-for-technology-busines-2RCYNWT.jpg",group-title="Bangla",SRK TV
 https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1  tvg-logo="https://bangabarta.com/storage/2025/08/Z-Bangla-Sonar.jpg",group-title="Bangla",Zee Bangla Sonar
-https://s3.itcnbd.live/server-5/stream/aW1nL3BsYXkucGhwP3N0cmVhbT0zMDU.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z_720/index.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/7/7f/Colors_Bangla_logo.svg/1280px-Colors_Bangla_logo.svg.png",group-title="Bangla",Colors Bangla
 https://catchup.yuppcdn.net/amazonv2/36/preview/colorsbanglahd/master/chunklist.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Zee_Bangla_logo.png",group-title="Bangla",Zee Bangla
@@ -157,7 +157,7 @@ https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 #EXTINF:-1  tvg-logo="https://cdn.vectorstock.com/i/1000v/91/01/retro-movie-club-logo-vector-61259101.jpg",group-title="Hindi",The Movie Club
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8
 #EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/31/1/star-gold-logo-png_seeklogo-310758.png",group-title="Hindi",Star Gold
-https://s3.itcnbd.live/server-5/stream/aW1nL3BsYXkucGhwP3N0cmVhbT00MDI.m3u8
+https://cdn1.moviemasti.net/iptv/9thUITTaawbTrJNH8W6R/dc-star-gold/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",group-title="Hindi",Hindi Movies 3
 https://vods2.aynaott.com/hindimovies/index.m3u8
 #EXTINF:-1  tvg-logo="https://p7.hiclipart.com/preview/878/103/676/zee-cinema-television-channel-zee-tv-zee-entertainment-enterprises-cinema-logo.jpg",group-title="Hindi",Zee Cinema
@@ -165,7 +165,7 @@ https://drk6xq0vhn.gpcdn.net/hls/zee_cinema_hd_t4tm1xp7lv5fd9z_720/index.m3u8
 #EXTINF:-1  tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c8/Zee_Anmol_Cinema_2_logo.png",group-title="Hindi",ZEE ANIMAL CINEMA 2
 http://103.175.73.12:8080/live/257/257_0.m3u8
 #EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/45/1/pictures-hd-logo-png_seeklogo-457044.png",group-title="Hindi",& Picture
-https://s3.itcnbd.live/server-12/stream/NQ.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t_720/index.m3u8
 #EXTINF:-1  tvg-logo="https://www.zeetvusa.com/wp-content/uploads/2020/07/zbollywood332-03.png",group-title="Hindi",Z Bollywood
 https://drk6xq0vhn.gpcdn.net/live/zee_bollywood_abr/live/zee_bollywood_720/chunks.m3u8
 #EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/19/1/southington-logo-png_seeklogo-192833.png",group-title="Hindi",South Station
@@ -186,8 +186,16 @@ https://mumt03.tangotv.in/Dsly5z3HGOLDMINESACTION/index.m3u8
 https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",group-title="Hindi",The Movie Club
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8
+#EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/31/1/ndtv-logo-png_seeklogo-314576.png",group-title="Hindi",NDTV
+https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/46b5543f-e66f-40c7-a687-1ce4e7ecb4f4/54f07f5c8adcf11ea2f5f6af0ff90f09/3.m3u8
 #EXTINF:-1  tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1b/B4U_MOVIES_2014.png",group-title="Hindi",B4U Movie
 https://amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv/playlist.m3u8
+
+
+#EXTINF:-1  tvg-logo="https://amanradigital.com/wp-content/uploads/2024/07/ary.png",group-title="Pakistan",Ary
+https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e4/Hum_TV_2013.png",group-title="Pakistan",Hum TV
+https://drk6xq0vhn.gpcdn.net/hls/hum_tv_720/index.m3u8
 
 
 #EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/6/2/hbo-logo-png_seeklogo-65764.png",group-title="English",HBO
@@ -197,7 +205,9 @@ https://tvsen3.aynaott.com/u3NjUrny/index.m3u8
 #EXTINF:-1  tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/9DA67180-77F0-4AAA-A1C4-148BEBA5BD25/3-1x1.png",group-title="English",Action Hollywood Movies
 https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/STAR_Movies_logo.svg/3840px-STAR_Movies_logo.svg.png",group-title="English",Star Movies
-https://s3.itcnbd.live/channel/c1115c8faed1ccb8.m3u8
+https://cdn1.moviemasti.net/iptv/9thUITTaawbTrJNH8W6R/dc-STAR-MOVIES-HD/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/bn/3/36/%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A7%81%E0%A6%AD%E0%A6%BF%E0%A6%9C_%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%9F_%E0%A6%8F%E0%A6%87%E0%A6%9A%E0%A6%A1%E0%A6%BF_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.png",group-title="English",Star Movies Select
+https://cdn1.moviemasti.net/iptv/9thUITTaawbTrJNH8W6R/dc-STAR-MOVIES-SELECT/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1  tvg-logo="https://www.vhv.rs/dpng/d/510-5104898_discovery-hd-logo-png-transparent-png.png",group-title="Documentary",Decovery HD
 https://drk6xq0vhn.gpcdn.net/live/discovery_sd_abr/live/discovery_sd/chunks.m3u8
@@ -208,7 +218,7 @@ https://tvsen6.aynaott.com/natgeo/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/756c50edae8599fb760cbbfb22010a75.png",group-title="Music",YRF MUSIC
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/da/Sangeet_Bangla_logo_2006.png",group-title="Music",Sangeet Bangla
-https://tvsen6.aynaott.com/hT5jHczt/index.m3u8
+https://cdn1.moviemasti.net/iptv/9thUITTaawbTrJNH8W6R/dc-SANGEET-BANGLA/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://i.pinimg.com/736x/3d/c1/bb/3dc1bba9997c5e514cbf03db21c01baf.jpg",group-title="Music",Dhoom Music
 https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/tracks-v1a1/mono.m3u8
 #EXTINF:-1  tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/Zoom_TV.png",group-title="Music",Zoom Music
@@ -228,12 +238,20 @@ https://wiselp.wiseplayout.com/9X_Tashan/master.m3u8
 
 
 
+#EXTINF:-1  tvg-logo="https://i.pinimg.com/1200x/32/95/ac/3295ac84946e66fc3a27a4e6364d1ae9.jpg",group-title="Kids",Sonic
+https://cdn1.moviemasti.net/iptv/9thUITTaawbTrJNH8W6R/dc-SONIC/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",group-title="Kids",Cartoon network
 https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/dc/Gopal_Bhar_animated_TV_series_title_card.webp",group-title="Kids",Gopal Bhar
 https://live20.bozztv.com/giatvplayout7/giatv-209611/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fe/2017_Disney_Junior_logo.png",group-title="Kids",Disney Jr
+https://tvsen7.aynaott.com/disney/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bb/Disney_Channel_2014_HD.png",group-title="Kids",Disney HD
+https://cdn1.moviemasti.net/iptv/9thUITTaawbTrJNH8W6R/dc-DISNEY-CHANNEL/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/sco/c/cc/Motu_Patlu_official_logo.png",group-title="Kids",Moto Patlu
 https://live20.bozztv.com/giatvplayout7/giatv-209902/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/31/2/pogo-logo-png_seeklogo-314943.png",group-title="Kids",Pogo
+https://drk6xq0vhn.gpcdn.net/hls/pogo_sd_720/index.m3u8
 #EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/50/2/tom-and-jerry-logo-png_seeklogo-506115.png",group-title="Kids",Tom and Jerry 2
 https://live20.bozztv.com/giatvplayout7/giatv-208314/playlist.m3u8
 

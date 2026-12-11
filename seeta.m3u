@@ -252,8 +252,8 @@ https://cdn1.moviemasti.net/iptv/9thUITTaawbTrJNH8W6R/dc-DISNEY-CHANNEL/tracks-v
 #https://live20.bozztv.com/giatvplayout7/giatv-209902/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/31/2/pogo-logo-png_seeklogo-314943.png",group-title="Kids",Pogo
 https://drk6xq0vhn.gpcdn.net/hls/pogo_sd_720/index.m3u8
-#EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/50/2/tom-and-jerry-logo-png_seeklogo-506115.png",group-title="Kids",Tom and Jerry 2
-#https://live20.bozztv.com/giatvplayout7/giatv-208314/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/50/2/tom-and-jerry-logo-png_seeklogo-506115.png",group-title="Kids",Tom and Jerry
+https://183.giatvcdn.com/giatvplayout7/giatv-208314/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://static.wikia.nocookie.net/mrmen/images/c/ca/Duronto_TV.png",group-title="Kids",Duronto Tv
 https://srktv.net/srktvhls/cdnlive_srktv_1080/index.m3u8
 

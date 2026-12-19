@@ -1,10 +1,11 @@
 #EXTM3U
 
 #EXTINF:-1  tvg-logo="https://uxwing.com/wp-content/themes/uxwing/download/video-photography-multimedia/live-video-icon.png",group-title="Sports",Live
-#https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/tracks-v1a1/mono.ts.m3u8
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/T_Sports_logo.svg/3840px-T_Sports_logo.svg.png",group-title="Sports",T Sports (ALL Network)
+https://public.iptv-channels.workers.dev/tvs5/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
 https://tvsen5.aynaott.com/Tndtrtnudrnur/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/0c/A_Sports_Logo.png",group-title="Sports",A sports
 https://tvsen7.aynaott.com/asports-bkp/index.m3u8
@@ -13,14 +14,17 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/in
 #EXTINF:-1  tvg-logo="https://goaltv.ca/static/media/goal-logo-color-1-rgb.84577cb6.png",group-title="Sports",Goal TV
 https://streams2.sofast.tv/sofast/goaltv/goaltv_2500k.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/0c/PTV_Logo.png",group-title="Sports",P Tv
+https://global.iptvstore.workers.dev/ptv-sports/audio.m3u8
 https://global.iptvstore.workers.dev/ptv-sports/720p.m3u8
 #EXTINF:-1  tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_dde39b3fb713d4946a32e2c8ad5db00a_playmist_cricket_gold_400x400.jpg",group-title="Sports",Cricket Gold
 https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
 #EXTINF:-1  tvg-logo="https://assets.the-afc.com/broadcasters/SRP_Tapmad_RGB-1.png",group-title="Sports",Tapmad
 #https://bpl24middleeast.akamaized.net/hls/live/2109311/j15klM//level_3.m3u8
 #EXTINF:-1  tvg-logo="https://bobgoldpr.com/wp-content/uploads/2024/10/Willow-Sports-Stacked-Logo-White-282x300.png",group-title="Sports",Willow 1
+https://tvsen7.aynaott.com/sdnrbyyyysdf/tracks-v1a1/mono.ts.m3u8
 https://tvsen7.aynaott.com/Sports1/tracks-v1a1/index.m3u8
 #EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/43/3/willow-movie-1988-logo-png_seeklogo-438820.png",group-title="Sports",Willow 2
+https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
 https://tvsen7.aynaott.com/rEBp38Ax/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/34/1/la-liga-logo-png_seeklogo-341075.png",group-title="Sports",Laliga
 # https://wiselp.wiseplayout.com/9X_Tashan/SD504/SD504.m3u8
@@ -68,17 +72,19 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd_720/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/45/1/btv-bangladesh-television-logo-png_seeklogo-459657.png" group-title="News",BTV HD
 https://nkafmbewiff.gpcdn.net/tile_2/1080p.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/53/1/somoy-tv-logo-png_seeklogo-536972.png" group-title="Bangla",Somoy Tv
+https://drk6xq0vhn.gpcdn.net/hls/somoy_tv_720/index.m3u8
 https://tvsen6.aynaott.com/4Xcqdofghuighhufge/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/b/b7/SA_TV_Bangladesh_Logo.svg/250px-SA_TV_Bangladesh_Logo.svg.png",group-title="Bangla",SA TV
 https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
 #https://tvsen6.aynaott.com/rELXJLYUFGULIKBHBkdu/tracks-a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Logo_of_Bijoy_TV.svg/250px-Logo_of_Bijoy_TV.svg.png" group-title="Bangla",Bijoy Tv
+https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv_720/index.m3u8
 https://tvsen6.aynaott.com/N8Xfbsdhsdhsdhb/index.m3u8
 #https://tvsen6.aynaott.com/N8Xfbsdhsdhsdhb/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://stage.akashdth.com/assets/uploads/channels_images/1751537128-35356560.png" group-title="Bangla",Rajdhani Tv
 https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO-7JLWzG-B5NyP80AnkF7NEc2_Usk9yAeQVdFkdBFoyq3OIE96ok4vey-&s=10" group-title="Bangla",Jomuna Tv
-https://tvsen6.aynaott.com/KGdZEdA7qzsdtjusdrjhadjhdh/tracks-v1a1/mono.ts.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv_720/index.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Logo_of_Ananda_TV.svg/3840px-Logo_of_Ananda_TV.svg.png" group-title="Bangla", Ananda
 https://drk6xq0vhn.gpcdn.net/hls/ananda_tv_720/index.m3u8
 #EXTINF:-1 tvg-id="019de785-3943-7dff-ae3b-9b79fed284a3" tvg-name="Channel 24" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_82f2d197736c65ee983b3d691ad7c1f3_playmist_channel24.png" group-title="Bangla",Channel 24
@@ -92,25 +98,26 @@ https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd_720/index.m3u8
 #EXTINF:-1  tvg-logo="https://m.media-amazon.com/images/I/21rORkifP6L.png",group-title="Bangla",Deshi TV (720p)
 https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d9/Ekushey_Television_Logo.svg/1280px-Ekushey_Television_Logo.svg.png",group-title="Bangla",Ekushey TV (480p)
+https://drk6xq0vhn.gpcdn.net/hls/ekushey_tv_720/index.m3u8
 https://tvsen6.aynaott.com/y4mEVZNAbxfgjfj/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/bn/8/83/%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%A8_%E0%A6%9F%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.png",group-title="Bangla",Green TV (1080p)
 https://tvsen6.aynaott.com/cLuA3hJR/index.m3u8
 #EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/23/2/r-tv-logo-png_seeklogo-237300.png",group-title="Bangla",group-title="Bangla",RTV (720p)
 https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8
 #EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/51/1/bangla-vision-tv-channel-logo-png_seeklogo-513051.png",group-title="Bangla",Bangla Vision (720p)
-https://tvsen5.aynaott.com/tgUzrtunsdrhnsn/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/bangla_vision_720/index.m3u8
 #EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/31/1/atn-bangla-logo-png_seeklogo-314509.png",group-title="Bangla",ATN Bangla (720p)
-https://tvsen5.aynaott.com/xftyxmxymnmyumytu/index.m3u8
+https://tvsen5.aynaott.com/xftyxmxymnmAF/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://mail.maasranga.tv/public/customize/newImage/logo.png",group-title="Bangla",Maasranga
 https://mtv.sunplex.live/MAASRANGA/index.m3u8
 #EXTINF:-1  tvg-logo="https://www.pngfind.com/pngs/m/162-1620250_asian-tv-bd-logo-hd-png-download.png",group-title="Bangla",Asian Tv
-https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/asian_tv_720/index.m3u8
 #EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/51/1/deepto-tv-logo-png_seeklogo-513994.png",group-title="Bangla",Deepto Tv
 https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
 #EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/42/1/channel-i-logo-png_seeklogo-427745.png",group-title="Bangla",Channel i
 https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
 #EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/39/1/ntv-channel-logo-png_seeklogo-396286.png",group-title="Bangla",NTV
-https://tvsen5.aynaott.com/xV4jEfdbtundrhurntd/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/ntv_hd_720/index.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ac/Channel_S_Official_LOGO.png",group-title="Bangla",Channel S
 https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd_720/index.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/bn/thumb/0/09/%E0%A6%AE%E0%A6%BE%E0%A6%87_%E0%A6%9F%E0%A6%BF%E0%A6%AD%E0%A6%BF_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg/3840px-%E0%A6%AE%E0%A6%BE%E0%A6%87_%E0%A6%9F%E0%A6%BF%E0%A6%AD%E0%A6%BF_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg.png",group-title="Bangla",My TV
@@ -120,7 +127,7 @@ https://app.ncare.live/live-orgin/gazibdz.stream/live-orgin/gazibdz.stream/chunk
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/bn/d/d6/%E0%A6%9C%E0%A6%BF-%E0%A6%B8%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%9C_%E0%A6%8F%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.png",group-title="Bangla",G-Series
 https://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/25/Desh_tv_logo.jpg",group-title="Bangla",Desh TV
-https://tvsen6.aynaott.com/ryFkXfhmcgjfhfhfnf/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/desh_tv_480/index.m3u8
 #EXTINF:-1  tvg-logo="https://w7.pngwing.com/pngs/573/1018/png-transparent-white-tv-illustration-television-android-tv-logo-old-tv-love-text-rectangle-thumbnail.png",group-title="Bangla",Enter TV
 https://live1.entertv.com.bd/entertv/index.fmp4.m3u8
 #EXTINF:-1  tvg-logo="https://probashitvonline.com/wp-content/uploads/2025/11/logomain.jpg",group-title="Bangla",Probashi
@@ -138,15 +145,15 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b2628
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Star_Jalsha_logo_2023.png/330px-Star_Jalsha_logo_2023.png",group-title="Bangla",Star Jalsha
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 #EXTINF:-1  tvg-logo="https://logowik.com/content/uploads/images/sony-aath9420.logowik.com.webp",group-title="Bangla",Sony Aath
-http://27.124.71.27/Sony_Aath/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
 #EXTINF:-1  tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/4/4c/Enterr10_Bangla_logo_%282020%29.png",group-title="Bangla",Ente10 Bangla
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/bn/e/ed/%E0%A6%9C%E0%A6%BE%E0%A6%97%E0%A7%8B_%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%9C.png",group-title="News",Jago News 24
 https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/37/1/atn-news-logo-png_seeklogo-375970.png",group-title="News",ATN News
-https://tvsen6.aynaott.com/da6WMXAk/index.m3u8
+https://tvsen6.aynaott.com/da6WMXAksrtyhFg/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/62/1/dbc-news-logo-png_seeklogo-626101.png",group-title="News",DBC News
-https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/dbc_news_720/index.m3u8
 #EXTINF:-1  tvg-logo="https://moviebangla.tv/wp-content/uploads/2024/06/moviebanglatv-logo-2.png",group-title="Bangla",Movie Bangla
 http://alvetv.com/moviebanglatv/8080/index.m3u8
 #EXTINF:-1  tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/61/Jalsha_Movies.png",group-title="Bangla",Star Jalsha Movies

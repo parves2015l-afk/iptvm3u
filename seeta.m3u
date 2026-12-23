@@ -171,7 +171,7 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_ent_hd_k7nm9px2qw4vz8a_720/index.m3u8
 #EXTINF:-1  tvg-logo="https://cdn.vectorstock.com/i/1000v/91/01/retro-movie-club-logo-vector-61259101.jpg",group-title="Hindi",The Movie Club
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8
 #EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/31/1/star-gold-logo-png_seeklogo-310758.png",group-title="Hindi",Star Gold
-http://103.114.11.37:8081/StarGold/index.m3u8?token=sbox
+https://media.amarnet.net/STAR_Gold/tracks-v1a1/mono.m3u8
 #EXTINF:-1  tvg-logo="https://images.seeklogo.com/logo-png/31/1/star-gold-logo-png_seeklogo-310758.png",group-title="Hindi",Star Gold Select
 http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox
 #EXTINF:-1  tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/32/StarPlus_logo_%282018%29.png",group-title="Hindi",Star Plus

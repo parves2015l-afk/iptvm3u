@@ -8,7 +8,7 @@
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
 #https://tvsen5.aynaott.com/Tndtrtnudrnur/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/0c/A_Sports_Logo.png",group-title="Sports",A sports
-https://tvsen7.aynaott.com/asports-bkp/index.m3u8
+https://media.amarnet.net/ASportsHD/tracks-v1a1/mono.m3u8
 #EXTINF:-1  tvg-logo="https://w7.pngwing.com/pngs/238/54/png-transparent-indian-premier-league-dd-sports-television-dd-national-cricket-television-text-sport-thumbnail.png",group-title="Sports",DD Sports
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 #EXTINF:-1  tvg-logo="https://goaltv.ca/static/media/goal-logo-color-1-rgb.84577cb6.png",group-title="Sports",Goal TV
@@ -29,10 +29,13 @@ https://tvsen7.aynaott.com/rEBp38Ax/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/34/1/la-liga-logo-png_seeklogo-341075.png",group-title="Sports",Laliga
 # https://wiselp.wiseplayout.com/9X_Tashan/SD504/SD504.m3u8
 #EXTINF:-1  tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b5/XTRA_2.png",group-title="Sports",BeIN Sports Extra
-https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
+https://media.amarnet.net/Bein_Sports_1/tracks-v1a1/mono.m3u8
+https://media.amarnet.net/beIN_Sports_Xtra/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/DzDHjCJm/20240823_024249.png",group-title="Sports",Star Sports 1
+https://media.amarnet.net/Star_Sports_1/tracks-v1a1/mono.m3u8
 https://starsportshindiii.pages.dev/720p.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zBgM9nK7/20240823_024306.png",group-title="Sports",Star Sports 2
+https://media.amarnet.net/Star_Sports_2_HD/tracks-v1a1/mono.m3u8
 https://tvsen7.aynaott.com/ssport2hd/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/330px-FOX_Sports_logo.svg.png",group-title="Sports", FOX FCB
 https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports1080p.m3u8
